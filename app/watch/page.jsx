@@ -45,6 +45,26 @@ const videos = [
       { name: 'Kundana K Lal', role: 'Founder Director, Vitti Research' },
     ],
   },
+  {
+    videoId: 'EBSnTgHwzDA',
+    title: 'Across Industries, One Ethos: Vasudhaiva Kutumbakam',
+    speakers: [
+      { name: 'Siddharth Shah', role: 'Co-Founder PharmEasy' },
+      { name: 'Shri. Sukhraj Nahar', role: 'Chairman & Managing Director, Nahar Group' },
+      { name: 'Shri. Prithviraj Kothari', role: 'Managing Director, RiddhiSiddhi Bullion Limited' },
+      { name: 'Sanjay Dangi', role: 'Director Authum Investment & Infrastructure ltd' },
+    ],
+  },
+  {
+    videoId: '4VKQ5xk1Yjw',
+    title: 'Healing the Global Family: Vasudhaiva Kutumbakam and AI Healthcare',
+    speakers: [
+      { name: 'Bhavik Kumar Jain', role: 'Startup founder in Health-AI & Podcaster' },
+      { name: 'Dr. Harsh Atul Hirani' },
+      { name: 'Dr. Alok Modi' },
+      { name: 'Dr. Milind Gune' },
+    ],
+  },
 ];
 
 export default function WatchPage() {
@@ -74,7 +94,7 @@ export default function WatchPage() {
                   {video.speakers.map((speaker) => (
                     <ListItem key={speaker.name}>
                       <Text fontWeight="700" color="brand.navy">{speaker.name}</Text>
-                      <Text mt={1} fontSize="16px" color="#625b52" lineHeight="1.6">{speaker.role}</Text>
+                      {speaker.role && <Text mt={1} fontSize="16px" color="#625b52" lineHeight="1.6">{speaker.role}</Text>}
                     </ListItem>
                   ))}
                 </List>
